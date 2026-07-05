@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand -->
+    <color name="primary">#2563EB</color>
+    <color name="primaryVariant">#1D4ED8</color>
+    <color name="primaryLight">#DBEAFE</color>
+
+    <color name="secondary">#10B981</color>
+    <color name="secondaryVariant">#059669</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#111827</color>
+    <color name="textSecondary">#6B7280</color>
+
+    <!-- Borders -->
+    <color name="divider">#E5E7EB</color>
+
+    <!-- Icons -->
+    <color name="iconColor">#374151</color>
+
+    <!-- Success / Warning / Error -->
+    <color name="success">#22C55E</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+
+    <!-- Base -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Category Colors -->
+    <color name="foodColor">#22C55E</color>
+    <color name="fuelColor">#F59E0B</color>
+    <color name="shoppingColor">#A855F7</color>
+    <color name="rentColor">#2563EB</color>
+    <color name="billColor">#EF4444</color>
+    <color name="transportColor">#06B6D4</color>
+    <color name="healthColor">#EC4899</color>
+    <color name="entertainmentColor">#8B5CF6</color>
+    <color name="groceriesColor">#84CC16</color>
+    <color name="othersColor">#64748B</color>
+
+</resources>
